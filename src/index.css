@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+.dither-backdrop {
+  background-color: #0c0c0c;
+  background-image:
+    radial-gradient(circle, #101010 1px, transparent 1px),
+    repeating-radial-gradient(ellipse at 30% 35%, #121212 0%, #424242 9%, #222 18%, #121212 25%);
+  background-size: 3px 3px, auto;
+}
